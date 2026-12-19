@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Settings &middot; PortfolioAI Trade Execution</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <h1>PortfolioAI Trade Execution</h1>
+      <span class="badge-mode" id="mode-badge">&nbsp;</span>
+    </div>
+    <nav>
+      <a href="/index.html">Trade</a>
+      <a href="/settings.html" class="active">Settings</a>
+    </nav>
+  </div>
+
+  <div class="app-shell">
+    <div id="query-banner"></div>
+
+    <h2 class="section-title">Brokerage Connection</h2>
+    <div class="card" id="brokerage-card">
+      <div class="empty">Loading&hellip;</div>
+    </div>
+
+    <h2 class="section-title">About</h2>
+    <div class="card">
+      <h3>PortfolioAI Trade Execution</h3>
+      <div class="reasoning">
+        Takes BUY/HOLD/SELL recommendations from PortfolioAI, requires an explicit
+        human confirmation, then submits the order to a connected brokerage.
+      </div>
+      <div class="reasoning">Built by <strong>Anant Natekar</strong>.</div>
+    </div>
+
+    <div class="settings-footer">PortfolioAI Trade Execution &middot; Built by Anant Natekar</div>
+  </div>
+
+<script src="/settings.js"></script>
+</body>
+</html>

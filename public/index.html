@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PortfolioAI Trade Execution</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <h1>PortfolioAI Trade Execution</h1>
+      <span class="badge-mode" id="mode-badge">&nbsp;</span>
+    </div>
+    <nav>
+      <a href="/index.html" class="active">Trade</a>
+      <a href="/settings.html">Settings</a>
+    </nav>
+  </div>
+
+  <div class="app-shell">
+    <div class="sub">Recommendations come in from PortfolioAI. Nothing reaches your brokerage until you confirm it below.</div>
+
+    <div id="brokerage-banner"></div>
+
+    <div class="row" style="justify-content:space-between;margin-bottom:10px;">
+      <a href="#" id="toggle-history" class="link" style="font-size:13px;">Show actioned/history</a>
+      <button class="cancel" id="clear-history" style="font-size:12px;">Clear history</button>
+    </div>
+
+    <div id="recs"></div>
+
+    <h2 class="section-title">Orders</h2>
+    <div id="orders"></div>
+  </div>
+
+<script src="/app.js"></script>
+</body>
+</html>
